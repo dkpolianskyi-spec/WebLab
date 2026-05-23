@@ -1,0 +1,14 @@
+$kind: http-request
+name: http://localhost:3000/users
+url: http://localhost:3000/users
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"danil4\",\r
+
+    \  \"email\": \"danil4@gmail.com\"\r
+
+    }"
+order: 3398301030568508
