@@ -1,0 +1,16 @@
+$kind: http-request
+name: http://localhost:3000/products
+url: http://localhost:3000/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Iphone 17\",\r
+
+    \    \"brand\": \"Apple\",\r
+
+    \    \"userId\": 4\r
+
+    }"
+order: 4319322185397469
